@@ -1,0 +1,7 @@
+{
+  "name": "NOWHILE",
+  "description": "QR in NOWHILE - A modern, animated, and extensive QR code generator with social media integration and advanced customization.",
+  "requestFramePermissions": [
+    "geolocation"
+  ]
+}
