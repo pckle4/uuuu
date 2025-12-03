@@ -95,7 +95,7 @@ const App: React.FC = () => {
               </div>
 
               {/* Right Column: Preview */}
-              <div className="lg:col-span-5 order-1 lg:order-2 lg:sticky lg:top-28 z-20 mb-8 lg:mb-0">
+              <div className="lg:col-span-5 order-1 lg:order-2 lg:sticky lg:top-36 h-fit z-20 mb-8 lg:mb-0">
                 <LivePreview 
                   category={activeCategory} 
                   data={inputData} 
@@ -109,7 +109,7 @@ const App: React.FC = () => {
   };
 
   return (
-    <div className="min-h-screen text-slate-900 flex flex-col font-sans selection:bg-indigo-100 selection:text-indigo-800 overflow-x-hidden">
+    <div className="min-h-screen text-slate-900 flex flex-col font-sans selection:bg-indigo-100 selection:text-indigo-800">
       {/* Dynamic Background */}
       <div className="fixed inset-0 -z-10 overflow-hidden pointer-events-none">
           <div className="absolute top-0 left-1/4 w-96 h-96 bg-indigo-200/20 rounded-full blur-3xl animate-float"></div>
